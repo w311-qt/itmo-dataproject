@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git commit:*)",
+      "Bash(git push:*)",
+      "Bash(git fetch:*)",
+      "Bash(python -c \"import pandas as pd; df=pd.read_csv\\(''data/raw/dataset.csv''\\); print\\(''RAW:'', df.shape\\); print\\(df.dtypes\\); print\\(\\); print\\(df[''source''].value_counts\\(\\)\\); print\\(\\); print\\(df[''label''].value_counts\\(\\)\\)\")",
+      "Bash(python -c \"import joblib; m=joblib.load\\(''models/topic_classifier.joblib''\\); print\\(''Model keys:'', list\\(m.keys\\(\\)\\)\\); print\\(''Model type:'', type\\(m[''model'']\\)\\); print\\(''Classes:'', m[''model''].classes_\\)\")",
+      "Bash(python -c \"import pandas as pd; df=pd.read_csv\\(''data/raw/dataset.csv''\\); print\\(''dataset.csv:'', df.shape\\); print\\(df[''source''].value_counts\\(\\)\\); df2=pd.read_csv\\(''data/raw/dataset_clean.csv''\\); print\\(''dataset_clean.csv:'', df2.shape\\)\")",
+      "Bash(python -c \":*)",
+      "Bash(python /c/Users/w311g/PycharmProjects/itmo-ds/check_annotation.py)",
+      "Bash(python run_pipeline.py --skip-annotation)",
+      "Bash(for f:*)",
+      "Bash(do echo:*)",
+      "Read(//c/Users/w311g/PycharmProjects/itmo-ds/.claude/skills/$f/**)",
+      "Bash(done)",
+      "Bash(cd:*)",
+      "Bash(python .claude/skills/filter/scripts/agent.py --mode filter --categories \"Sports,Business\")",
+      "Bash(python .claude/skills/filter/scripts/agent.py --mode filter --categories \"технологии,спорт\")",
+      "Skill(filter)",
+      "Skill(clean)",
+      "Skill(quality)",
+      "Skill(annotate)"
+    ]
+  }
+}
